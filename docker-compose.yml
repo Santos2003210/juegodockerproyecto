@@ -1,0 +1,12 @@
+services:
+
+game:
+build: .
+container_name: game-ivan
+  
+  command: python main.py
+
+  tty true:
+  
+
+  stdin_open: true
